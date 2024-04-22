@@ -2,20 +2,20 @@
 Nguyễn Chí Công
 Dương Minh Hưng
 Nguyễn Thị Nga
-#introduction:
+# Introduction:
 
 5w1h
 
-#UML project:
+# UML project:
 1. Sơ đồ cấu trúc(structure diagram)
 
 2. Sơ đồ chi tiết(Behavioral diagram)
 (sequence diagram, activity diagram...)
 
-#Database:
+# Database:
 (6 bước)
 
-#analysis
+# Analysis
 1. Thông tin ca nhân(Entity), gồm thuộc tính, trường gì
 2. Quan hệ giữa cấc thực thể
 3. Xác định các trường khóa của các thực thể
@@ -24,7 +24,7 @@ Nguyễn Thị Nga
 6. Sử dụng hệ quản lý CSDL để xây dựng thực thể, thuộc tính, liên hệ
 
 
-# web developments:
+# Web developments:
 1. Technologies
 front end
 back end
