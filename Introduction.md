@@ -1,4 +1,4 @@
-# Introduction Website bán hàng (dom react, dynamic dom)
+# Introduction: Website bán hàng (dom react, dynamic dom)
 ## Cho phép người dùng sử dụng(user)
 - Tạo account, đăng nhập vào hệ thống;
 - Tìm kiếm và xem thông tin sản phẩm theo từ kháo;
