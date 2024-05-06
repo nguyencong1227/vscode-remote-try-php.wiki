@@ -1,8 +1,8 @@
 # Introduction: Website bán hàng (dom react, dynamic dom)
 ## Cho phép người dùng sử dụng(user)
 - Tạo account, đăng nhập vào hệ thống;
-- Tìm kiếm và xem thông tin sản phẩm theo từ kháo;
-- Quản lý giỏ hàng (shoping cart) để tiến hành đặt (order) trực tuyến: Thêm, sửa, xóa cập nhật giỏ hàng;
+- Tìm kiếm và xem thông tin sản phẩm theo từ khóa;
+- Quản lý giỏ hàng (shopping cart) để tiến hành đặt (order) trực tuyến: Thêm, sửa, xóa cập nhật giỏ hàng;
 - Quản lý danh sách sản phẩm mong muốn (wishlist);
 - Xem xét các kết quả đặt của mình;
 
