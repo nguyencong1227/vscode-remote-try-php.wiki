@@ -13,3 +13,5 @@
 - 
 3. Activity Diagram
 - 
+4. Deployment Diagram
+- ![Deployment](https://github.com/nguyencong1227/vscode-remote-try-php/blob/main/image/deploymentweb.png)
