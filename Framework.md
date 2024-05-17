@@ -24,17 +24,21 @@ Laravel được sử dụng rộng rãi trong phát triển ứng dụng web, t
 - Composer: [Download](https://getcomposer.org/download/)
 ### Tạo Project Laravel
 Để khởi tạo một dự án Laravel, sử dụng terminal chạy câu lệnh
-composer create-project laravel/laravel [tên project]
+
+**composer create-project laravel/laravel [tên project]**
 - Câu lệnh trên thực hiện tải và lưu dự án Laravel tại thư mục Terminal đang trỏ tới
 ![image](https://github.com/nguyencong1227/vscode-remote-try-php/assets/100331906/5ff87713-0411-47d2-bd94-cc1113b2f9e7)
+
 Đối với dự án được tải từ Github, cần cài đặt các package cho dự án bằng câu lệnh sau: **composer install**
 - Câu lệnh trên thực hiện tải các package cần thiết của dự án Laravel là lưu tại thư mục vendor
 - Các package tải về được cấu hình bên trong file composer.json
 - Để cập nhập lại các package của dự án cần chạy lệnh sau: **composer update**
+
 Chạy project: truy cập vào thư mục chứa project và chạy lệnh: **php artisan serve**
 - Câu lệnh thực hiện khởi động máy chủ web với PORT là 8000, địa chỉ truy cập là: **locallhost:8000**
 
 ![image](https://github.com/nguyencong1227/vscode-remote-try-php/assets/100331906/30b48205-4256-4dc2-92c3-399c39cc10fe)
+
 - Để thay đổi PORT khởi động máy chủ, ta thêm phía sau câu lệnh "--port <port cần thay>. 
 
 Ví dụ: php artisan serve --host 0.0.0.0 --port 8080
