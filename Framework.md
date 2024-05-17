@@ -16,20 +16,18 @@ Laravel được sử dụng rộng rãi trong phát triển ứng dụng web, t
 - Truy vấn cơ sở dữ liệu: Laravel cung cấp một cách tiếp cận đơn giản và hiệu quả để truy vấn cơ sở dữ liệu, cho phép truy vấn thông qua cú pháp đơn giản hoặc sử dụng một bộ lọc mạnh mẽ.
 - Hỗ trợ tốt cho giao diện dòng lệnh: Laravel có thể được sử dụng để tạo và quản lý các tác vụ liên quan đến dòng lệnh như tạo migration, seed database hoặc tạo test.
 - Cộng đồng phát triển mạnh mẽ
-## Cài đặt Laravel
+### Cài đặt Laravel
 Để cài đặt trang Web sử dụng Laravel cần cài đặt: 
 - Xampp hoặc máy chủ web Apache: [Download](https://www.apachefriends.org/download.html)
 - PHP (>=8.1)
 - Hệ quản trị cơ sở dữ liệu 
 - Composer: [Download](https://getcomposer.org/download/)
-## Tạo Project Laravel
-### Để khởi tạo một dự án Laravel, sử dụng terminal chạy câu lệnh
+### Tạo Project Laravel
+Để khởi tạo một dự án Laravel, sử dụng terminal chạy câu lệnh
 composer create-project laravel/laravel [tên project]
 - Câu lệnh trên thực hiện tải và lưu dự án Laravel tại thư mục Terminal đang trỏ tới
 ![image](https://github.com/nguyencong1227/vscode-remote-try-php/assets/100331906/5ff87713-0411-47d2-bd94-cc1113b2f9e7)
-### Đối với dự án được tải từ Github, cần cài đặt các package cho dự án bằng câu lệnh sau: 
-
-composer install
+Đối với dự án được tải từ Github, cần cài đặt các package cho dự án bằng câu lệnh sau: **composer install**
 - Câu lệnh trên thực hiện tải các package cần thiết của dự án Laravel là lưu tại thư mục vendor
 - Các package tải về được cấu hình bên trong file composer.json
 - Để cập nhập lại các package của dự án cần chạy lệnh sau: **composer update**
@@ -42,7 +40,7 @@ Chạy project: truy cập vào thư mục chứa project và chạy lệnh: **p
 Ví dụ: php artisan serve --host 0.0.0.0 --port 8080
 
 Mở trình duyệt: http://localhost:8000
-## MVC trong Laravel
+### MVC trong Laravel
 ![image](https://github.com/nguyencong1227/vscode-remote-try-php/assets/100331906/2f541cc8-dacd-4b5c-848f-6c5dd28bfce1)
 - Models: Chứa các class biểu diễn dữ liệu, truy cập CSDL (làm việc với CSDL)
 - Controllers: Chứa các class xử lý các yêu cầu HTTP từ người dùng
