@@ -46,6 +46,7 @@ Ví dụ: php artisan serve --host 0.0.0.0 --port 8080
 Mở trình duyệt: http://localhost:8000
 ### MVC trong Laravel
 2.	Link github: https://github.com/duongminhhung/intern-newwave/
+
 Giải thích:
 
 
