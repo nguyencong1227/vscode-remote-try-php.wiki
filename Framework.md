@@ -1,4 +1,4 @@
-## Laravel
+## Câu 1 Laravel
 ### Laravel là gì?
 Laravel là một framework web mã nguồn mở được viết bằng ngôn ngữ PHP. Laravel cung cấp một kiến trúc MVC (Model-View-Controller) cho phép phát triển ứng dụng web dễ dàng hơn và có tính bảo mật cao hơn.
 
@@ -27,7 +27,7 @@ Laravel được sử dụng rộng rãi trong phát triển ứng dụng web, t
 
 **composer create-project laravel/laravel [tên project]**
 - Câu lệnh trên thực hiện tải và lưu dự án Laravel tại thư mục Terminal đang trỏ tới
-![image](https://github.com/nguyencong1227/vscode-remote-try-php/assets/100331906/5ff87713-0411-47d2-bd94-cc1113b2f9e7)
+<img src="https://github.com/nguyencong1227/vscode-remote-try-php/assets/100331906/5ff87713-0411-47d2-bd94-cc1113b2f9e7" alt="Image" width="640">
 
 Đối với dự án được tải từ Github, cần cài đặt các package cho dự án bằng câu lệnh sau: **composer install**
 - Câu lệnh trên thực hiện tải các package cần thiết của dự án Laravel là lưu tại thư mục vendor
@@ -37,7 +37,7 @@ Laravel được sử dụng rộng rãi trong phát triển ứng dụng web, t
 Chạy project: truy cập vào thư mục chứa project và chạy lệnh: **php artisan serve**
 - Câu lệnh thực hiện khởi động máy chủ web với PORT là 8000, địa chỉ truy cập là: **locallhost:8000**
 
-![image](https://github.com/nguyencong1227/vscode-remote-try-php/assets/100331906/30b48205-4256-4dc2-92c3-399c39cc10fe)
+<img src="https://github.com/nguyencong1227/vscode-remote-try-php/assets/100331906/30b48205-4256-4dc2-92c3-399c39cc10fe" alt="Image" width="640">
 
 - Để thay đổi PORT khởi động máy chủ, ta thêm phía sau câu lệnh "--port <port cần thay>. 
 
@@ -45,40 +45,43 @@ Ví dụ: php artisan serve --host 0.0.0.0 --port 8080
 
 Mở trình duyệt: http://localhost:8000
 ### MVC trong Laravel
-![image](https://github.com/nguyencong1227/vscode-remote-try-php/assets/100331906/2f541cc8-dacd-4b5c-848f-6c5dd28bfce1)
-- Models: Chứa các class biểu diễn dữ liệu, truy cập CSDL (làm việc với CSDL)
-- Controllers: Chứa các class xử lý các yêu cầu HTTP từ người dùng
-- Views: Chứa các file giao diện của web (hiển thị dữ liệu) 
-- Routes: Chứa các file định tuyến URL của trang web
-## WordPress
-### WordPress là gì?
-WordPress là một mã nguồn web mở để quản trị nội dung (CMS – Content Management System ) và cũng là một nền tảng blog (Blog Platform) được viết trên ngôn ngữ PHP sử dụng hệ quản trị cơ sở dữ liệu MySQL
-### Cài đặt WordPress bằng trình cài đặt tự động
-Với trình cài đặt tự động của Host, bạn không cần tìm hiểu cách cài đặt WordPress nữa. Quá trình cài đặt nhanh gọn, hoàn toàn tự động sẽ giúp bạn tạo website WordPress ngay:
-
-1. Truy cập vào control panel của Host và chọn icon Auto Installer.
-2. Điền WordPress trong chỗ tìm kiếm. Bạn sẽ thấy phiên bản mới nhất của WordPress hiện ra. Click vào nó.
-
-![image](https://github.com/nguyencong1227/vscode-remote-try-php/assets/76642260/b7ed95d1-5b53-4fa6-8863-2aa9186f7fca)
+2.	Link github: https://github.com/duongminhhung/intern-newwave/
+Giải thích:
 
 
-3. Điền các thông tin cần thiết:
-* URL – Đường dẫn của trang WordPress. Nếu bạn muốn cài vào thư gốc hãy để trống
-* Language – Chọn ngôn ngữ WordPress.
-* Administrator Username – Bạn phải sử dụng tên này để đăng nhập vào dashboard của WordPress.
-* Administrator Password – Mật khẩu bạn dùng để đăng nhập vào dashboard của WordPress.
-* Administrator Email – Email address của bạn. Chúng tôi khuyên sử dụng email công việc của bạn tại đây, nó sẽ được dùng để nhận thông báo và đổi mật khẩu.
-* Website Title – Tiêu đề Website của bạn.
-* Website Tagline – Slogan của Website của bạn, dùng để miêu tả website của bạn dùng để làm gì
-4. Nhấn nút Install.
+Route: cấu hình các đường dẫn
 
-### Cài đặt WordPress thủ công
-Nếu vì lý do nào đó mà trình cài đặt tự động WordPress không hoạt động được hoặc chỉ đơn giản là bạn tìm hiểu CMS hoạt động như thế nào. Hướng dẫn cài đặt WordPress thủ công bên dưới sẽ đi qua từng bước cụ thể để giúp bạn tự cài đặt WordPress:
-1. [Tải file](https://wordpress.org/download/) cài đặt WordPress mới nhất và giải nén ra
-2. Tải toàn bộ file WordPress đó lên thư mục public_html bằng File Manager hoặc bằng [FTP client](https://www.hostinger.vn/huong-dan/lam-the-nao-de-cau-hinh-filezilla-client/) như [FileZilla](https://filezilla-project.org/)
 
-3. Tạo MySQL database và user cho WordPress trong trang quản trị Hosting:
+![image](https://github.com/nguyencong1227/vscode-remote-try-php/assets/76642260/6c7432ea-ee79-4326-81ea-73f196995379)<br>
+Controller: xử ly logic
 
-![image](https://github.com/nguyencong1227/vscode-remote-try-php/assets/76642260/bb825019-b8f6-4799-8262-23b81ea55cf7)
 
-4. Hoàn tất bằng wizard cài đặt WordPress
+![image](https://github.com/nguyencong1227/vscode-remote-try-php/assets/76642260/79e3c57e-1057-46c7-9c53-de2f9adf353d)<br>
+Model: thao tác với dữ liệu
+
+
+![image](https://github.com/nguyencong1227/vscode-remote-try-php/assets/76642260/d020925d-6d4b-4827-a261-47132e6d985a)<br>
+
+
+Link website: https://q1-academy.nws-dev.com/
+
+![image](https://github.com/nguyencong1227/vscode-remote-try-php/assets/76642260/c6282be8-6b23-4eae-b2d6-263ef4f5bf1e)
+![image](https://github.com/nguyencong1227/vscode-remote-try-php/assets/76642260/a6e4e16b-3072-4dfa-aa88-6a7a65736962)
+
+## Câu 2:
+1.	Vấn đề an ninh
+Thương mại điện tử (e-commerce) đối mặt với nhiều vấn đề an ninh do tính chất trực tuyến và sự nhạy cảm của thông tin khách hàng. Một số vấn đề an ninh chính bao gồm:
+- Tấn công DDoS (Distributed Denial of Service): Tấn công này làm gián đoạn dịch vụ, gây ra tình trạng trang web không thể truy cập.
+- Lừa đảo (Phishing): Tấn công lừa đảo nhằm đánh cắp thông tin cá nhân và tài khoản của người dùng.
+- Tấn công SQL Injection: Kẻ tấn công lợi dụng các lỗ hổng trong các câu truy vấn SQL để truy cập và thay đổi dữ liệu trong cơ sở dữ liệu.
+- Malware (Phần mềm độc hại): Phần mềm độc hại có thể gây ra nhiều thiệt hại, bao gồm đánh cắp thông tin, phá hủy dữ liệu hoặc theo dõi hoạt động của người dùng.
+- Man-in-the-Middle Attack (Tấn công trung gian): Kẻ tấn công can thiệp vào giao tiếp giữa hai bên để đánh cắp hoặc thay đổi thông tin.
+- Vấn đề xác thực và ủy quyền: Nếu không được quản lý tốt, có thể dẫn đến truy cập trái phép vào hệ thống.
+2.	Giải pháp
+- Sử dụng HTTPS Mục đích: Bảo mật thông tin truyền tải giữa người dùng và máy chủ. Cách thực hiện: Cài đặt chứng chỉ SSL/TLS cho trang web.
+- Xác thực hai yếu tố (Two-Factor Authentication - 2FA) Mục đích: Tăng cường bảo mật bằng cách yêu cầu người dùng xác thực thêm một yếu tố thứ hai ngoài mật khẩu. Cách thực hiện: Tích hợp hệ thống 2FA như Google Authenticator, gửi mã OTP qua SMS hoặc email.
+- Sử dụng tường lửa ứng dụng web (WAF) Mục đích: Bảo vệ ứng dụng khỏi các tấn công phổ biến như SQL Injection, XSS. Cách thực hiện: Cài đặt và cấu hình một WAF như ModSecurity, AWS WAF.
+- Mã hóa dữ liệu Mục đích: Bảo vệ dữ liệu nhạy cảm, đặc biệt là thông tin cá nhân và tài chính. Cách thực hiện: Sử dụng các thuật toán mã hóa mạnh như AES hoặc RSA để mã hóa dữ liệu trong cơ sở dữ liệu và trong quá trình truyền tải.
+- Chính sách mật khẩu mạnh Mục đích: Đảm bảo người dùng sử dụng mật khẩu mạnh, khó đoán. Cách thực hiện: Yêu cầu mật khẩu bao gồm ít nhất 8 ký tự, có chữ hoa, chữ thường, số và ký tự đặc biệt.
+- Kiểm tra bảo mật thường xuyên Mục đích: Phát hiện và khắc phục các lỗ hổng bảo mật trước khi chúng bị khai thác. Cách thực hiện: Sử dụng các công cụ như OWASP ZAP, Burp Suite để thực hiện kiểm tra bảo mật định kỳ.
+
