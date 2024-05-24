@@ -54,7 +54,7 @@ Route: cấu hình các đường dẫn
 
 
 ![image](https://github.com/nguyencong1227/vscode-remote-try-php/assets/76642260/6c7432ea-ee79-4326-81ea-73f196995379)<br>
-Controller: xử ly logic
+Controller: xử lý logic
 
 
 ![image](https://github.com/nguyencong1227/vscode-remote-try-php/assets/76642260/79e3c57e-1057-46c7-9c53-de2f9adf353d)<br>
