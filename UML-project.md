@@ -1,8 +1,11 @@
 ## Sơ đồ cấu trúc(structure diagram)
 1. Class Diagram
 - ![website](https://github.com/nguyencong1227/vscode-remote-try-php/blob/main/image/Classweb.png)
+
 Hình 1. Sơ đồ lớp của dự án thương mại điện tử cho SÁCH
+
 Figure 1. Class Diagram for the Book commercial project
+
 2. Component Diagram
 - ![component](https://github.com/nguyencong1227/vscode-remote-try-php/blob/main/image/component_web.png)
 3. Package Diagram
